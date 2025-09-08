@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Frame Locadora</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #f9f9f9;
+        }
+
+        .navbar-brand {
+            font-weight: bold;
+            font-size: 24px;
+            color: #ff0000 !important;
+        }
+
+        .logo-icon {
+            width: 40px;
+            margin-right: 8px;
+        }
+
+        .card {
+            height: 100%;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        .card img {
+            height: 350px;
+            object-fit: contain;
+            background-color: #000;
+        }
+
+        .card-body {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            min-height: 150px;
+            text-align: center;
+        }
+
+        .btn-danger {
+            transition: all 0.3s ease;
+        }
+
+        .btn-danger:hover {
+            background-color: #ff4d4d;
+            transform: scale(1.05);
+        }
+
+        footer {
+            background: #222;
+            color: #fff;
+            padding: 15px;
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .navbar-nav .nav-link.active {
+            color: #ff0000 !important;
+            font-weight: bold;
+            border-bottom: 2px solid #ff0000;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <img src="logo2.png" alt="Logo" class="logo-icon">
+                <h3>Frame</h3>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Catálogo</a></li>
+                    <li class="nav-item"><a class="nav-link" href="categorias.html">Categorias</a></li>
+                    <li class="nav-item">
+                        <a class="nav-link" data-bs-toggle="modal" data-bs-target="#loginModal">Login</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Carrossel -->
+    <div id="carouselExampleCaptions" class="carousel slide">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
+                aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+                aria-label="Slide 2"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <a href="mal.html">
+                    <img src="horaposter.jpg" class="d-block w-100" alt="Hora do Mal">
+                </a>
+                <div class="carousel-caption d-none d-md-block">
+                    <h4 style="color:red;">Hora Do Mal</h4>
+                    <p>Quando o relógio marca, o mal desperta.</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <a href="muf.html">
+                    <img src="mumu.jpg" class="d-block w-100" alt="Mufasa">
+                </a>
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Mufasa: O Rei Leão</h5>
+                    <p>A história do rei que começou tudo.</p>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+            data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+            data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+
+    <!-- Catálogo -->
+    <div class="container mt-4">
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-md-4 g-4">
+            <!-- Filmes -->
+            <div class="col">
+                <div class="card">
+                    <img src="batma.jpg" class="card-img-top" alt="Batman">
+                    <div class="card-body">
+                        <h5 class="card-title">Batman: O Cavaleiro das Trevas</h5>
+                        <p class="card-text">Ação | 2008</p>
+                        <a href="batman.html" class="btn btn-danger w-100">Alugar</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card">
+                    <img src="Carros_2.jpg" class="card-img-top" alt="Carros 2">
+                    <div class="card-body">
+                        <h5 class="card-title">Carros 2</h5>
+                        <p class="card-text">Animação | 2011</p>
+                        <a href="carros2.html" class="btn btn-danger w-100">Alugar</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card">
+                    <img src="invoca.jpg" class="card-img-top" alt="Invocação do Mal 2">
+                    <div class="card-body">
+                        <h5 class="card-title">Invocação do Mal 2</h5>
+                        <p class="card-text">Terror | 2016</p>
+                        <a href="invoca.html" class="btn btn-danger w-100">Alugar</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card">
+                    <img src="norbit.jpg" class="card-img-top" alt="Norbit">
+                    <div class="card-body">
+                        <h5 class="card-title">Norbit</h5>
+                        <p class="card-text">Comédia | 2007</p>
+                        <a href="norbit.html" class="btn btn-danger w-100">Alugar</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-md-4 g-4 mt-4">
+            <div class="col">
+                <div class="card">
+                    <img src="Forrest.jpg" class="card-img-top" alt="Forrest">
+                    <div class="card-body">
+                        <h5 class="card-title">Forrest Gump - O Contador de Histórias</h5>
+                        <p class="card-text">Comédia | 1994</p>
+                        <a href="forrest.html" class="btn btn-danger w-100">Alugar</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card">
+                    <img src="hr2.jpg" class="card-img-top" alt="A Hora do Mal">
+                    <div class="card-body">
+                        <h5 class="card-title">A Hora do Mal</h5>
+                        <p class="card-text">Terror | 2025</p>
+                        <a href="mal.html" class="btn btn-danger w-100">Alugar</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card">
+                    <img src="scarface.jpg" class="card-img-top" alt="Scarface">
+                    <div class="card-body">
+                        <h5 class="card-title">Scarface</h5>
+                        <p class="card-text">Ação | 1983</p>
+                        <a href="scar.html" class="btn btn-danger w-100">Alugar</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card">
+                    <img src="mufasa.jpg" class="card-img-top" alt="Mufasa: O Rei Leão">
+                    <div class="card-body">
+                        <h5 class="card-title">Mufasa: O Rei Leão</h5>
+                        <p class="card-text">Animação | 2024</p>
+                        <a href="muf.html" class="btn btn-danger w-100">Alugar</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Login -->
+    <div class="modal fade" id="loginModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Login / Cadastro</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="mb-3">
+                            <label class="form-label">Email</label>
+                            <input type="email" class="form-control" placeholder="Digite seu email">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Senha</label>
+                            <input type="password" class="form-control" placeholder="Digite sua senha">
+                        </div>
+                        <button type="submit" class="btn btn-danger w-100">Entrar</button>
+                        <p class="mt-2 text-center">Ainda não tem conta? <a href="#">Cadastrar</a></p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 Locadora Frame | Todos os direitos reservados</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
